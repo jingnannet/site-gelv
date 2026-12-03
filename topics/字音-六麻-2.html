@@ -1,1 +1,343 @@
-PCFET0NUWVBFIGh0bWw+PGh0bWwgbGFuZz0iemgtQ04iPjxoZWFkPjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij48bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLGluaXRpYWwtc2NhbGU9MSI+PHRpdGxlPuWtl+mfs8K35YWt6bq7wrcy5aOwIC0g5qC85b6LIC0g6I2G5Y2X5p2e5qKTPC90aXRsZT48bGluayByZWw9InN0eWxlc2hlZXQiIGhyZWY9Imh0dHBzOi8vamluZ25hbi5uZXQvYXNzZXRzL2luay5jc3MiPjxzY3JpcHQ+KGZ1bmN0aW9uKCl7dmFyIHQ9bG9jYWxTdG9yYWdlLmdldEl0ZW0oJ2pubnotdGhlbWUnKXx8J2xpZ2h0Jztkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuc2V0QXR0cmlidXRlKCdkYXRhLXRoZW1lJyx0KX0pKCk7CmZ1bmN0aW9uIHRvZ2dsZVRoZW1lKCl7dmFyIGM9ZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LmdldEF0dHJpYnV0ZSgnZGF0YS10aGVtZScpPT09J2RhcmsnPydsaWdodCc6J2RhcmsnO2RvY3VtZW50LmRvY3VtZW50RWxlbWVudC5zZXRBdHRyaWJ1dGUoJ2RhdGEtdGhlbWUnLGMpO2xvY2FsU3RvcmFnZS5zZXRJdGVtKCdqbm56LXRoZW1lJyxjKTtkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCcudGhlbWUtYnRuJykuZm9yRWFjaChmdW5jdGlvbihiKXtiLnRleHRDb250ZW50PWM9PT0nZGFyayc/J+KYgCc6J+KYvid9KX0KZnVuY3Rpb24gdG9nZ2xlTWVudSgpe3ZhciBtPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdtZW51Jyk7bS5jbGFzc0xpc3QudG9nZ2xlKCdvcGVuJyl9PC9zY3JpcHQ+PGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSIuLi9zaXRlLWV4dHJhLmNzcyI+PG1ldGEgbmFtZT0iZGVzY3JpcHRpb24iIGNvbnRlbnQ9IuWtl+mfs8K35YWt6bq7wrcy5aOwIC0g5qC85b6LIC0g6I2G5Y2X5p2e5qKTIj4KPGxpbmsgcmVsPSJjYW5vbmljYWwiIGhyZWY9Imh0dHBzOi8vZ2Vsdi5qaW5nbmFuLm5ldC90b3BpY3Mv5a2X6Z+zLeWFrem6uy0yLmh0bWwiPgo8c2NyaXB0IHR5cGU9ImFwcGxpY2F0aW9uL2xkK2pzb24iPnsiQGNvbnRleHQiOiJodHRwczovL3NjaGVtYS5vcmciLCJAdHlwZSI6IldlYlBhZ2UiLCJuYW1lIjoi5a2X6Z+zwrflha3purvCtzLlo7AgLSDmoLzlvosgLSDojYbljZfmnZ7mopMiLCJ1cmwiOiJodHRwczovL2dlbHYuamluZ25hbi5uZXQvdG9waWNzL+Wtl+mfsy3lha3purstMi5odG1sIn08L3NjcmlwdD4KPC9oZWFkPjxib2R5Pgo8ZGl2IGNsYXNzPSJ0b3BiYXIiPjxhIGNsYXNzPSJicmFuZCIgaHJlZj0iLi4vaW5kZXguaHRtbCI+PHNwYW4gY2xhc3M9InN0YW1wIj7ojYY8L3NwYW4+6I2G5Y2X5p2e5qKTPHNtYWxsPuagvOW+izwvc21hbGw+PC9hPjxuYXYgY2xhc3M9InRvcG5hdiI+PGEgaHJlZj0iaHR0cHM6Ly9zaGkuamluZ25hbi5uZXQiPuivlzwvYT48YSBocmVmPSJodHRwczovL2NpLmppbmduYW4ubmV0Ij7or408L2E+PGEgaHJlZj0iaHR0cHM6Ly9xdS5qaW5nbmFuLm5ldCI+5puyPC9hPjxhIGhyZWY9Imh0dHBzOi8veGlhb3NodW8uamluZ25hbi5uZXQiPuWwj+ivtDwvYT48YSBocmVmPSJodHRwczovL3NoaXNodS5qaW5nbmFuLm5ldCI+5Y+y5LmmPC9hPjxhIGhyZWY9Imh0dHBzOi8vamluZ3NodS5qaW5nbmFuLm5ldCI+57uP5LmmPC9hPjxhIGhyZWY9Imh0dHBzOi8vZ3V3ZW4uamluZ25hbi5uZXQiPuWPpOaWhzwvYT48YSBocmVmPSJodHRwczovL3ppYnUuamluZ25hbi5uZXQiPuivuOWtkDwvYT48YSBocmVmPSJodHRwczovL2d1d2VuemkuamluZ25hbi5uZXQiPuWPpOaWh+WtlzwvYT48YSBocmVmPSJodHRwczovL2dlbHYuamluZ25hbi5uZXQiPuagvOW+izwvYT48YSBocmVmPSJodHRwczovL3NoYW5neGkuamluZ25hbi5uZXQiPui1j+aekDwvYT48YSBocmVmPSJodHRwczovL2NoZW5neXUuamluZ25hbi5uZXQiPuaIkOivrTwvYT48L25hdj48ZGl2IGNsYXNzPSJ0b3BhY3QiPjxidXR0b24gY2xhc3M9Imljb25idG4gbWVudS1idG4iIG9uY2xpY2s9InRvZ2dsZU1lbnUoKSI+4piwPC9idXR0b24+PGJ1dHRvbiBjbGFzcz0iaWNvbmJ0biB0aGVtZS1idG4iIG9uY2xpY2s9InRvZ2dsZVRoZW1lKCkiPuKYvjwvYnV0dG9uPjwvZGl2PjwvZGl2Pgo8ZGl2IGNsYXNzPSJtZW51LXBhbmVsIiBpZD0ibWVudSI+PGEgaHJlZj0iaHR0cHM6Ly9zaGkuamluZ25hbi5uZXQiPuivlzwvYT48YSBocmVmPSJodHRwczovL2NpLmppbmduYW4ubmV0Ij7or408L2E+PGEgaHJlZj0iaHR0cHM6Ly9xdS5qaW5nbmFuLm5ldCI+5puyPC9hPjxhIGhyZWY9Imh0dHBzOi8veGlhb3NodW8uamluZ25hbi5uZXQiPuWwj+ivtDwvYT48YSBocmVmPSJodHRwczovL3NoaXNodS5qaW5nbmFuLm5ldCI+5Y+y5LmmPC9hPjxhIGhyZWY9Imh0dHBzOi8vamluZ3NodS5qaW5nbmFuLm5ldCI+57uP5LmmPC9hPjxhIGhyZWY9Imh0dHBzOi8vZ3V3ZW4uamluZ25hbi5uZXQiPuWPpOaWhzwvYT48YSBocmVmPSJodHRwczovL3ppYnUuamluZ25hbi5uZXQiPuivuOWtkDwvYT48YSBocmVmPSJodHRwczovL2d1d2VuemkuamluZ25hbi5uZXQiPuWPpOaWh+WtlzwvYT48YSBocmVmPSJodHRwczovL2dlbHYuamluZ25hbi5uZXQiPuagvOW+izwvYT48YSBocmVmPSJodHRwczovL3NoYW5neGkuamluZ25hbi5uZXQiPui1j+aekDwvYT48YSBocmVmPSJodHRwczovL2NoZW5neXUuamluZ25hbi5uZXQiPuaIkOivrTwvYT48L2Rpdj4KPG1haW4gc3R5bGU9Im1heC13aWR0aDoxMDAwcHg7bWFyZ2luOjAgYXV0bztwYWRkaW5nOjkwcHggMjBweCA4MHB4Ij4KPGEgY2xhc3M9ImJhY2siIGhyZWY9Ii4uL2luZGV4Lmh0bWwiPuKGkCDov5Tlm57moLzlvovpppbpobU8L2E+CjxoMSBzdHlsZT0iZm9udC1zaXplOjI4cHg7Zm9udC13ZWlnaHQ6NTAwO21hcmdpbjoxNnB4IDAgOHB4Ij7lrZfpn7PCt+WFrem6u8K3MuWjsDwvaDE+CjxwIHN0eWxlPSJjb2xvcjp2YXIoLS1tdXRlZCk7Zm9udC1zaXplOjEzcHg7bWFyZ2luLWJvdHRvbToyMHB4Ij40NiDlrZcgwrcgNDYg5p2hPC9wPgo8ZGl2IGNsYXNzPSJjYXJkIiBzdHlsZT0ibWFyZ2luLWJvdHRvbToxNnB4Ij48cCBzdHlsZT0iZm9udC1zaXplOjEzcHg7Y29sb3I6dmFyKC0tbXV0ZWQpIj7mj5DnpLrvvJrmjIkgPGI+Q3RybCtGPC9iPiDlnKjmnKzpobXmn6Xmib7lhbfkvZPlhoXlrrk8L3A+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuS9mDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5L2YCuaLvOmfs++8mnNoZQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK6Z+15pGE77ya5YGHPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuWIkjwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5YiSCuaLvOmfs++8mmh1YQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya5oi26IqxCuWkmumfs+W6j+WPt++8mjEK6Z+15pGE77ya5YGHCumfs+mfteWcsDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7ljY48L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuWNjgrmi7zpn7PvvJpodWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muaItuiKsQrlpJrpn7Pluo/lj7fvvJoxCumfteaRhO+8muWBhwrpn7Ppn7XlnLA8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5ZC+PC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7lkL4K5ou86Z+z77yad3UK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muS6lOS5jgrlpJrpn7Pluo/lj7fvvJoyCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY08L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5aiDPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7lqIMK5ou86Z+z77yad2EK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muaWvOS9swrlpJrpn7Pluo/lj7fvvJoyCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY08L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5bKIPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7lsogK5ou86Z+z77yaeWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muioseWKoArpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5pmT5byA5LqM6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuaLjzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5ouPCuaLvOmfs++8mm5hCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrlpbPliqAK5aSa6Z+z5bqP5Y+377yaMgrpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2NPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuaLvzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5ou/CuaLvOmfs++8mm5hCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrpn7XmkYTvvJrlgYc8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5o+2PC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7mj7YK5ou86Z+z77yaeWUK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CumfteaRhO+8muWBhzwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7mlpw8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuaWnArmi7zpn7PvvJp4aWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muS7pemBrgrpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5Lul5byA5LiJ6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuadtzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5p23CuaLvOmfs++8mnBhCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrokrLlt7QK5aSa6Z+z5bqP5Y+377yaMQrpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2NPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuafpTwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+5p+lCuaLvOmfs++8mmNoYQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya5aOr5L2zCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY3vvJrltIflvIDkvbPlubM8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5raCPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7mtoIK5ou86Z+z77yadHUK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muebtOmtmgrlpJrpn7Pluo/lj7fvvJozCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY08L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+5ravPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7mtq8K5ou86Z+z77yaeWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8mumtmue+iArlpJrpn7Pluo/lj7fvvJozCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY08L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+54isPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7niKwK5ou86Z+z77yacGEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muiSsuW3tArpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5bm25LqM6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPueItzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+54i3CuaLvOmfs++8mnllCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrpn7XmkYTvvJrlgYc8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+54mZPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7niZkK5ou86Z+z77yaeWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muS6lOWKoArpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya55aR5byA5LqM6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPueKmDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+54qYCuaLvOmfs++8mm1hCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrojqvpnJ4K6Z+15pGE77ya5YGHCumfs+mfteWcsOS9je+8muaYjuS6jOm6u+W5szwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7nkIo8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPueQigrmi7zpn7PvvJp5YQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK6Z+15pGE77ya5YGHPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPueQtjwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+55C2CuaLvOmfs++8mnBhCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrokrLlt7QK6Z+15pGE77ya5YGHCumfs+mfteWcsOS9je+8muW5tuS6jOm6u+W5szwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7nkZU8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPueRlQrmi7zpn7PvvJp4aWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muiDoeWKoArpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5Yyj5byA5LqM6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPueirDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+56KsCuaLvOmfs++8mnhpYQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya6IOh5YqgCuWkmumfs+W6j+WPt++8mjEK6Z+15pGE77ya5YGHCumfs+mfteWcsDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7np4U8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuenhQrmi7zpn7PvvJpjaGEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muWuheWKoArlpJrpn7Pluo/lj7fvvJoxCumfteaRhO+8muWBhwrpn7Ppn7XlnLA8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+56yvPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7nrK8K5ou86Z+z77yabnUK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muS5g+mDvQrlpJrpn7Pluo/lj7fvvJoyCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY08L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6IC2PC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7ogLYK5ou86Z+z77yaeWUK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muS7pemBrgrpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5Lul5byA5LiJ6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuiKvTwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6Iq9CuaLvOmfs++8mnlhCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrkupTliqAK6Z+15pGE77ya5YGHCumfs+mfteWcsOS9je+8mueWkeW8gOS6jOm6u+W5szwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7ojLY8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuiMtgrmi7zpn7PvvJpjaGEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muWuheWKoArpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5r6E5byA5LqM6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuiSmDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6JKYCuaLvOmfs++8mnJ1CuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrlpbPkvZkK5aSa6Z+z5bqP5Y+377yaMgrpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2NPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuiSqzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6JKrCuaLvOmfs++8mmN1bwrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya5Y2z5aS3CuWkmumfs+W6j+WPt++8mjIK6Z+15pGE77ya5YGHCumfs+mfteWcsDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7olbg8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuiVuArmi7zpn7PvvJp4aWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muiDoeWKoArpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5Yyj5byA5LqM6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPuibhzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6JuHCuaLvOmfs++8mnNoZQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya5byL5pSvCuWkmumfs+W6j+WPt++8mjIK6Z+15pGE77ya5YGHCumfs+mfteWcsDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7on4Y8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPuifhgrmi7zpn7PvvJptYQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya6I6r6ZyeCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY3vvJrmmI7kuozpurvlubM8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6KGZPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7ooZkK5ou86Z+z77yaeWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muiqnuWxhQrlpJrpn7Pluo/lj7fvvJoyCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY08L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6LWuPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7ota4K5ou86Z+z77yaeGlhCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrog6HliqAK6Z+15pGE77ya5YGHCumfs+mfteWcsOS9je+8muWMo+W8gOS6jOm6u+W5szwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7ot4E8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPui3gQrmi7zpn7PvvJpwYQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya5YKN5LiLCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY3vvJrlubbkuozpurvkuIo8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6YGQPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7pgZAK5ou86Z+z77yaeGlhCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrog6HliqAK6Z+15pGE77ya5YGHCumfs+mfteWcsOS9je+8muWMo+W8gOS6jOm6u+W5szwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7pgqo8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPumCqgrmi7zpn7PvvJp4aWUK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muS7pemBrgrpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5Lul5byA5LiJ6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPumLmDwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6YuYCuaLvOmfs++8mmh1YQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya5LqU5LmOCuWkmumfs+W6j+WPt++8mjIK6Z+15pGE77ya5YGHCumfs+mfteWcsDwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7pjZw8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPumNnArmi7zpn7PvvJp4aWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muiDoeWKoArpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5Yyj5byA5LqM6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPumSrzwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6ZKvCuaLvOmfs++8mnBhCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrmma7lt7QK6Z+15pGE77ya5YGHCumfs+mfteWcsOS9je+8mua7guS6jOm6u+W5szwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7pnJ48L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPumcngrmi7zpn7PvvJp4aWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muiDoeWKoArpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya5Yyj5byA5LqM6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPumoojwvaDI+PGRpdiBjbGFzcz0ibWV0YSI+5L2a5ZCNPC9kaXY+PGRpdiBjbGFzcz0iY29udGVudCI+6aiiCuaLvOmfs++8mnhpYQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya6IOh5YqgCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY3vvJrljKPlvIDkuozpurvlubM8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6aqFPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7pqoUK5ou86Z+z77yaaHVhCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrmiLboirEK6Z+15pGE77ya5YGHCumfs+mfteWcsOS9je+8muWMo+WQiOS6jOm6u+W5szwvZGl2PjwvZGl2PjxkaXYgY2xhc3M9Iml0ZW0iPjxoMj7purs8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPum6uwrmi7zpn7PvvJptYQrlo7DosIPvvJoyCuW5s+awtOmftemDqO+8muWFrem6uwrlub/pn7Xpn7Xpg6jvvJrpursK5Y+N5YiH77ya6I6r6ZyeCumfteaRhO+8muWBhwrpn7Ppn7XlnLDkvY3vvJrmmI7kuozpurvlubM8L2Rpdj48L2Rpdj48ZGl2IGNsYXNzPSJpdGVtIj48aDI+6b2WPC9oMj48ZGl2IGNsYXNzPSJtZXRhIj7kvZrlkI08L2Rpdj48ZGl2IGNsYXNzPSJjb250ZW50Ij7pvZYK5ou86Z+z77yaeWEK5aOw6LCD77yaMgrlubPmsLTpn7Xpg6jvvJrlha3pursK5bm/6Z+16Z+16YOo77ya6bq7CuWPjeWIh++8muS6lOWKoArpn7XmkYTvvJrlgYcK6Z+z6Z+15Zyw5L2N77ya55aR5byA5LqM6bq75bmzPC9kaXY+PC9kaXY+PGRpdiBjbGFzcz0iaXRlbSI+PGgyPvCqiYo8L2gyPjxkaXYgY2xhc3M9Im1ldGEiPuS9muWQjTwvZGl2PjxkaXYgY2xhc3M9ImNvbnRlbnQiPvCqiYoK5ou86Z+z77yaaHVhCuWjsOiwg++8mjIK5bmz5rC06Z+16YOo77ya5YWt6bq7CuW5v+mftemftemDqO+8mum6uwrlj43liIfvvJrmiLboirEK6Z+15pGE77ya5YGHCumfs+mfteWcsOS9je+8muWMo+WQiOS6jOm6u+W5szwvZGl2PjwvZGl2PjwvbWFpbj4KPGZvb3RlciBjbGFzcz0iZm9vdGVyIj48ZGl2IGNsYXNzPSJzZWFsLXNtIj7ojYY8L2Rpdj48ZGl2PuiNhuWNl+adnuaikyDCtyDmoLzlvovliIbnq5k8L2Rpdj48ZGl2IGNsYXNzPSJsaW5rcyI+PGEgaHJlZj0iaHR0cHM6Ly9qaW5nbmFuLm5ldCI+5Li756uZPC9hPjxhIGhyZWY9Ii4uL2luZGV4Lmh0bWwiPuacrOermemmlumhtTwvYT48L2Rpdj48ZGl2IGNsYXNzPSJob25lc3QiPuaVsOaNruadpeiHquW8gOaUvuadpea6kCDCtyDmnKrpgJDlrZfmoLjlr7nljp/lhbggwrcg6aG15YaF5p+l5om+55SoIEN0cmwrRjwvZGl2PjwvZm9vdGVyPgo8ZGl2IGNsYXNzPSJib3R0b20tbmF2Ij48YSBocmVmPSJodHRwczovL3NoaS5qaW5nbmFuLm5ldCI+PHNwYW4gY2xhc3M9ImljbyI+4peHPC9zcGFuPuivlzwvYT48YSBocmVmPSJodHRwczovL2NpLmppbmduYW4ubmV0Ij48c3BhbiBjbGFzcz0iaWNvIj7il4c8L3NwYW4+6K+NPC9hPjxhIGhyZWY9Imh0dHBzOi8vcXUuamluZ25hbi5uZXQiPjxzcGFuIGNsYXNzPSJpY28iPuKXhzwvc3Bhbj7mm7I8L2E+PGEgaHJlZj0iaHR0cHM6Ly94aWFvc2h1by5qaW5nbmFuLm5ldCI+PHNwYW4gY2xhc3M9ImljbyI+4peHPC9zcGFuPuWwj+ivtDwvYT48YSBocmVmPSJodHRwczovL3NoaXNodS5qaW5nbmFuLm5ldCI+PHNwYW4gY2xhc3M9ImljbyI+4peHPC9zcGFuPuWPsuS5pjwvYT48YSBocmVmPSJodHRwczovL2ppbmdzaHUuamluZ25hbi5uZXQiPjxzcGFuIGNsYXNzPSJpY28iPuKXhzwvc3Bhbj7nu4/kuaY8L2E+PGEgaHJlZj0iaHR0cHM6Ly9ndXdlbi5qaW5nbmFuLm5ldCI+PHNwYW4gY2xhc3M9ImljbyI+4peHPC9zcGFuPuWPpOaWhzwvYT48YSBocmVmPSJodHRwczovL3ppYnUuamluZ25hbi5uZXQiPjxzcGFuIGNsYXNzPSJpY28iPuKXhzwvc3Bhbj7or7jlrZA8L2E+PGEgaHJlZj0iaHR0cHM6Ly9ndXdlbnppLmppbmduYW4ubmV0Ij48c3BhbiBjbGFzcz0iaWNvIj7il4c8L3NwYW4+5Y+k5paH5a2XPC9hPjxhIGhyZWY9Imh0dHBzOi8vZ2Vsdi5qaW5nbmFuLm5ldCI+PHNwYW4gY2xhc3M9ImljbyI+4peHPC9zcGFuPuagvOW+izwvYT48L2Rpdj48c2NyaXB0IHNyYz0iLi4vc2l0ZS1leHRyYS5qcyI+PC9zY3JpcHQ+PC9ib2R5PjwvaHRtbD4=
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>字音·六麻·2声 - 格律 - 荆南杞梓</title><link rel="stylesheet" href="https://jingnan.net/assets/ink.css"><script>(function(){var t=localStorage.getItem('jnnz-theme')||'light';document.documentElement.setAttribute('data-theme',t)})();
+function toggleTheme(){var c=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',c);localStorage.setItem('jnnz-theme',c);document.querySelectorAll('.theme-btn').forEach(function(b){b.textContent=c==='dark'?'☀':'☾'})}
+function toggleMenu(){var m=document.getElementById('menu');m.classList.toggle('open')}</script><link rel="stylesheet" href="../site-extra.css"><meta name="description" content="字音·六麻·2声 - 格律 - 荆南杞梓">
+<link rel="canonical" href="https://gelv.jingnan.net/topics/字音-六麻-2.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"字音·六麻·2声 - 格律 - 荆南杞梓","url":"https://gelv.jingnan.net/topics/字音-六麻-2.html"}</script>
+</head><body>
+<div class="topbar"><a class="brand" href="../index.html"><span class="stamp">荆</span>荆南杞梓<small>格律</small></a><nav class="topnav"><a href="https://shi.jingnan.net">诗</a><a href="https://ci.jingnan.net">词</a><a href="https://qu.jingnan.net">曲</a><a href="https://xiaoshuo.jingnan.net">小说</a><a href="https://shishu.jingnan.net">史书</a><a href="https://jingshu.jingnan.net">经书</a><a href="https://guwen.jingnan.net">古文</a><a href="https://zibu.jingnan.net">诸子</a><a href="https://guwenzi.jingnan.net">古文字</a><a href="https://gelv.jingnan.net">格律</a><a href="https://shangxi.jingnan.net">赏析</a><a href="https://chengyu.jingnan.net">成语</a></nav><div class="topact"><button class="iconbtn menu-btn" onclick="toggleMenu()">☰</button><button class="iconbtn theme-btn" onclick="toggleTheme()">☾</button></div></div>
+<div class="menu-panel" id="menu"><a href="https://shi.jingnan.net">诗</a><a href="https://ci.jingnan.net">词</a><a href="https://qu.jingnan.net">曲</a><a href="https://xiaoshuo.jingnan.net">小说</a><a href="https://shishu.jingnan.net">史书</a><a href="https://jingshu.jingnan.net">经书</a><a href="https://guwen.jingnan.net">古文</a><a href="https://zibu.jingnan.net">诸子</a><a href="https://guwenzi.jingnan.net">古文字</a><a href="https://gelv.jingnan.net">格律</a><a href="https://shangxi.jingnan.net">赏析</a><a href="https://chengyu.jingnan.net">成语</a></div>
+<main style="max-width:1000px;margin:0 auto;padding:90px 20px 80px">
+<a class="back" href="../index.html">← 返回格律首页</a>
+<h1 style="font-size:28px;font-weight:500;margin:16px 0 8px">字音·六麻·2声</h1>
+<p style="color:var(--muted);font-size:13px;margin-bottom:20px">46 字 · 46 条</p>
+<div class="card" style="margin-bottom:16px"><p style="font-size:13px;color:var(--muted)">提示：按 <b>Ctrl+F</b> 在本页查找具体内容</p></div><div class="item"><h2>佘</h2><div class="meta">佚名</div><div class="content">佘
+拼音：she
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+韵摄：假</div></div><div class="item"><h2>划</h2><div class="meta">佚名</div><div class="content">划
+拼音：hua
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：戶花
+多音序号：1
+韵摄：假
+音韵地</div></div><div class="item"><h2>华</h2><div class="meta">佚名</div><div class="content">华
+拼音：hua
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：戶花
+多音序号：1
+韵摄：假
+音韵地</div></div><div class="item"><h2>吾</h2><div class="meta">佚名</div><div class="content">吾
+拼音：wu
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：五乎
+多音序号：2
+韵摄：假
+音韵地位</div></div><div class="item"><h2>娃</h2><div class="meta">佚名</div><div class="content">娃
+拼音：wa
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：於佳
+多音序号：2
+韵摄：假
+音韵地位</div></div><div class="item"><h2>岈</h2><div class="meta">佚名</div><div class="content">岈
+拼音：ya
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：許加
+韵摄：假
+音韵地位：晓开二麻平</div></div><div class="item"><h2>拏</h2><div class="meta">佚名</div><div class="content">拏
+拼音：na
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：女加
+多音序号：2
+韵摄：假
+音韵地位</div></div><div class="item"><h2>拿</h2><div class="meta">佚名</div><div class="content">拿
+拼音：na
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+韵摄：假</div></div><div class="item"><h2>揶</h2><div class="meta">佚名</div><div class="content">揶
+拼音：ye
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+韵摄：假</div></div><div class="item"><h2>斜</h2><div class="meta">佚名</div><div class="content">斜
+拼音：xia
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：以遮
+韵摄：假
+音韵地位：以开三麻平</div></div><div class="item"><h2>杷</h2><div class="meta">佚名</div><div class="content">杷
+拼音：pa
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：蒲巴
+多音序号：1
+韵摄：假
+音韵地位</div></div><div class="item"><h2>查</h2><div class="meta">佚名</div><div class="content">查
+拼音：cha
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：士佳
+韵摄：假
+音韵地位：崇开佳平</div></div><div class="item"><h2>涂</h2><div class="meta">佚名</div><div class="content">涂
+拼音：tu
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：直魚
+多音序号：3
+韵摄：假
+音韵地位</div></div><div class="item"><h2>涯</h2><div class="meta">佚名</div><div class="content">涯
+拼音：ya
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：魚羈
+多音序号：3
+韵摄：假
+音韵地位</div></div><div class="item"><h2>爬</h2><div class="meta">佚名</div><div class="content">爬
+拼音：pa
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：蒲巴
+韵摄：假
+音韵地位：并二麻平</div></div><div class="item"><h2>爷</h2><div class="meta">佚名</div><div class="content">爷
+拼音：ye
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+韵摄：假</div></div><div class="item"><h2>牙</h2><div class="meta">佚名</div><div class="content">牙
+拼音：ya
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：五加
+韵摄：假
+音韵地位：疑开二麻平</div></div><div class="item"><h2>犘</h2><div class="meta">佚名</div><div class="content">犘
+拼音：ma
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：莫霞
+韵摄：假
+音韵地位：明二麻平</div></div><div class="item"><h2>琊</h2><div class="meta">佚名</div><div class="content">琊
+拼音：ya
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+韵摄：假</div></div><div class="item"><h2>琶</h2><div class="meta">佚名</div><div class="content">琶
+拼音：pa
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：蒲巴
+韵摄：假
+音韵地位：并二麻平</div></div><div class="item"><h2>瑕</h2><div class="meta">佚名</div><div class="content">瑕
+拼音：xia
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：胡加
+韵摄：假
+音韵地位：匣开二麻平</div></div><div class="item"><h2>碬</h2><div class="meta">佚名</div><div class="content">碬
+拼音：xia
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：胡加
+多音序号：1
+韵摄：假
+音韵地</div></div><div class="item"><h2>秅</h2><div class="meta">佚名</div><div class="content">秅
+拼音：cha
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：宅加
+多音序号：1
+韵摄：假
+音韵地</div></div><div class="item"><h2>笯</h2><div class="meta">佚名</div><div class="content">笯
+拼音：nu
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：乃都
+多音序号：2
+韵摄：假
+音韵地位</div></div><div class="item"><h2>耶</h2><div class="meta">佚名</div><div class="content">耶
+拼音：ye
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：以遮
+韵摄：假
+音韵地位：以开三麻平</div></div><div class="item"><h2>芽</h2><div class="meta">佚名</div><div class="content">芽
+拼音：ya
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：五加
+韵摄：假
+音韵地位：疑开二麻平</div></div><div class="item"><h2>茶</h2><div class="meta">佚名</div><div class="content">茶
+拼音：cha
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：宅加
+韵摄：假
+音韵地位：澄开二麻平</div></div><div class="item"><h2>蒘</h2><div class="meta">佚名</div><div class="content">蒘
+拼音：ru
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：女余
+多音序号：2
+韵摄：假
+音韵地位</div></div><div class="item"><h2>蒫</h2><div class="meta">佚名</div><div class="content">蒫
+拼音：cuo
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：即夷
+多音序号：2
+韵摄：假
+音韵地</div></div><div class="item"><h2>蕸</h2><div class="meta">佚名</div><div class="content">蕸
+拼音：xia
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：胡加
+韵摄：假
+音韵地位：匣开二麻平</div></div><div class="item"><h2>蛇</h2><div class="meta">佚名</div><div class="content">蛇
+拼音：she
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：弋支
+多音序号：2
+韵摄：假
+音韵地</div></div><div class="item"><h2>蟆</h2><div class="meta">佚名</div><div class="content">蟆
+拼音：ma
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：莫霞
+韵摄：假
+音韵地位：明二麻平</div></div><div class="item"><h2>衙</h2><div class="meta">佚名</div><div class="content">衙
+拼音：ya
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：語居
+多音序号：2
+韵摄：假
+音韵地位</div></div><div class="item"><h2>赮</h2><div class="meta">佚名</div><div class="content">赮
+拼音：xia
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：胡加
+韵摄：假
+音韵地位：匣开二麻平</div></div><div class="item"><h2>跁</h2><div class="meta">佚名</div><div class="content">跁
+拼音：pa
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：傍下
+韵摄：假
+音韵地位：并二麻上</div></div><div class="item"><h2>遐</h2><div class="meta">佚名</div><div class="content">遐
+拼音：xia
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：胡加
+韵摄：假
+音韵地位：匣开二麻平</div></div><div class="item"><h2>邪</h2><div class="meta">佚名</div><div class="content">邪
+拼音：xie
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：以遮
+韵摄：假
+音韵地位：以开三麻平</div></div><div class="item"><h2>鋘</h2><div class="meta">佚名</div><div class="content">鋘
+拼音：hua
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：五乎
+多音序号：2
+韵摄：假
+音韵地</div></div><div class="item"><h2>鍜</h2><div class="meta">佚名</div><div class="content">鍜
+拼音：xia
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：胡加
+韵摄：假
+音韵地位：匣开二麻平</div></div><div class="item"><h2>钯</h2><div class="meta">佚名</div><div class="content">钯
+拼音：pa
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：普巴
+韵摄：假
+音韵地位：滂二麻平</div></div><div class="item"><h2>霞</h2><div class="meta">佚名</div><div class="content">霞
+拼音：xia
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：胡加
+韵摄：假
+音韵地位：匣开二麻平</div></div><div class="item"><h2>騢</h2><div class="meta">佚名</div><div class="content">騢
+拼音：xia
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：胡加
+韵摄：假
+音韵地位：匣开二麻平</div></div><div class="item"><h2>骅</h2><div class="meta">佚名</div><div class="content">骅
+拼音：hua
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：戶花
+韵摄：假
+音韵地位：匣合二麻平</div></div><div class="item"><h2>麻</h2><div class="meta">佚名</div><div class="content">麻
+拼音：ma
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：莫霞
+韵摄：假
+音韵地位：明二麻平</div></div><div class="item"><h2>齖</h2><div class="meta">佚名</div><div class="content">齖
+拼音：ya
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：五加
+韵摄：假
+音韵地位：疑开二麻平</div></div><div class="item"><h2>𪉊</h2><div class="meta">佚名</div><div class="content">𪉊
+拼音：hua
+声调：2
+平水韵部：六麻
+广韵韵部：麻
+反切：戶花
+韵摄：假
+音韵地位：匣合二麻平</div></div></main>
+<footer class="footer"><div class="seal-sm">荆</div><div>荆南杞梓 · 格律分站</div><div class="links"><a href="https://jingnan.net">主站</a><a href="../index.html">本站首页</a></div><div class="honest">数据来自开放来源 · 未逐字核对原典 · 页内查找用 Ctrl+F</div></footer>
+<div class="bottom-nav"><a href="https://shi.jingnan.net"><span class="ico">◇</span>诗</a><a href="https://ci.jingnan.net"><span class="ico">◇</span>词</a><a href="https://qu.jingnan.net"><span class="ico">◇</span>曲</a><a href="https://xiaoshuo.jingnan.net"><span class="ico">◇</span>小说</a><a href="https://shishu.jingnan.net"><span class="ico">◇</span>史书</a><a href="https://jingshu.jingnan.net"><span class="ico">◇</span>经书</a><a href="https://guwen.jingnan.net"><span class="ico">◇</span>古文</a><a href="https://zibu.jingnan.net"><span class="ico">◇</span>诸子</a><a href="https://guwenzi.jingnan.net"><span class="ico">◇</span>古文字</a><a href="https://gelv.jingnan.net"><span class="ico">◇</span>格律</a></div><script src="../site-extra.js"></script></body></html>
