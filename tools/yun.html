@@ -1,11 +1,91 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>查韵台 - 荆南杞梓</title><link rel="stylesheet" href="../site-extra.css">
-<script>(function(){var t=localStorage.getItem('jnnz-theme')||'light';document.documentElement.setAttribute('data-theme',t)})();function toggleTheme(){var c=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',c);localStorage.setItem('jnnz-theme',c)}function toggleMenu(){document.getElementById('menu').classList.toggle('open')}</script>
-<script src="../search-index.js"></script><script src="../site-extra.js"></script></head><body>
-<div class="topbar"><a class="brand" href="../index.html"><span class="stamp">荆</span>查韵台</a><nav class="topnav"><a href="https://shi.jingnan.net">诗</a><a href="https://ci.jingnan.net">词</a><a href="https://qu.jingnan.net">曲</a><a href="https://xiaoshuo.jingnan.net">小说</a><a href="https://shishu.jingnan.net">史书</a><a href="https://jingshu.jingnan.net">经书</a><a href="https://guwen.jingnan.net">古文</a><a href="https://zibu.jingnan.net">诸子</a><a href="https://guwenzi.jingnan.net">古文字</a><a href="https://gelv.jingnan.net">格律</a><a href="https://shangxi.jingnan.net">赏析</a><a href="https://chengyu.jingnan.net">成语</a></nav><div class="topact"><button class="iconbtn menu-btn" onclick="toggleMenu()">☰</button><button class="iconbtn theme-btn" onclick="toggleTheme()">☾</button></div></div>
-<div class="menu-panel" id="menu"><a href="https://shi.jingnan.net">诗</a><a href="https://ci.jingnan.net">词</a><a href="https://qu.jingnan.net">曲</a><a href="https://xiaoshuo.jingnan.net">小说</a><a href="https://shishu.jingnan.net">史书</a><a href="https://jingshu.jingnan.net">经书</a><a href="https://guwen.jingnan.net">古文</a><a href="https://zibu.jingnan.net">诸子</a><a href="https://guwenzi.jingnan.net">古文字</a><a href="https://gelv.jingnan.net">格律</a><a href="https://shangxi.jingnan.net">赏析</a><a href="https://chengyu.jingnan.net">成语</a></div>
-<main style="max-width:900px;margin:0 auto;padding:90px 20px 80px"><a class="back" href="../index.html">← 返回首页</a><h1 style="font-size:28px;font-weight:500;margin:16px 0 8px">查韵台</h1>
-<p class="lead">输入一个汉字，查《平水韵》韵部、声调、拼音与同韵字。全部在浏览器本地完成。</p>
-<div class="searchbox"><input id="ch" placeholder="例如：东、月、花" onkeydown="if(event.key==='Enter')run()"><button onclick="run()">查韵</button></div><div id="out" style="margin-top:24px"></div></main><footer class="footer">荆南杞梓 · 格律 · 浏览器本地运行 · <a href="../legal.html">免责声明</a></footer><div class="bottom-nav"><a href="https://shi.jingnan.net"><span class="ico">◇</span>诗</a><a href="https://ci.jingnan.net"><span class="ico">◇</span>词</a><a href="https://qu.jingnan.net"><span class="ico">◇</span>曲</a><a href="https://xiaoshuo.jingnan.net"><span class="ico">◇</span>小说</a><a href="https://shishu.jingnan.net"><span class="ico">◇</span>史书</a><a href="https://jingshu.jingnan.net"><span class="ico">◇</span>经书</a><a href="https://guwen.jingnan.net"><span class="ico">◇</span>古文</a><a href="https://zibu.jingnan.net"><span class="ico">◇</span>诸子</a><a href="https://guwenzi.jingnan.net"><span class="ico">◇</span>古文字</a><a href="https://gelv.jingnan.net"><span class="ico">◇</span>格律</a></div></body><script>var D={chars:{},yun:{}};fetch('yun-data.json').then(function(r){return r.json()}).then(function(x){D=x});
-function run(){var c=document.getElementById('ch').value.trim().charAt(0);var o=D.chars[c];if(!o){document.getElementById('out').innerHTML='<p>未收录「'+c+'」</p>';return}
-var same=(D.yun[o.yun]||[]).slice(0,200);document.getElementById('out').innerHTML='<div class="card"><h2>'+c+'</h2><p>韵部：'+o.yun+' · 声调：'+o.tone+' · 拼音：'+o.p+'</p><p>反切：'+o.fan+'</p>'+(o.url?'<p><a href="../'+o.url+'">查看该字条目 →</a></p>':'')+'</div><h3>同韵字（'+same.length+'）</h3><div class="grid">'+same.map(function(x){return '<a class="card" href="'+(D.chars[x].url?'../'+D.chars[x].url:'#')+'">'+x+'</a>'}).join('')+'</div>'}</script></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>查韵台 · 格律 · 荆南杞梓</title>
+<meta name="description" content="输入一个汉字，查《平水韵》韵部、声调、拼音、反切与同韵字，全部在浏览器本地完成。">
+<meta name="theme-color" content="#fbf7ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="荆南杞梓">
+<meta property="og:title" content="查韵台 · 格律 · 荆南杞梓">
+<meta property="og:description" content="输入一个汉字，查《平水韵》韵部、声调、拼音、反切与同韵字，全部在浏览器本地完成。">
+<meta property="og:url" content="https://gelv.jingnan.net/tools/yun.html">
+<meta property="og:image" content="https://gelv.jingnan.net/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gelv.jingnan.net/tools/yun.html">
+<link rel="icon" href="../assets/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/lxgw-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/jn.css?v=14fb03c8">
+<script id="jn-theme-pre">(function(){var p=null;try{p=JSON.parse(decodeURIComponent((document.cookie.match(/(?:^|; )jn_prefs=([^;]*)/)||[])[1]||''))}catch(e){}var t=(p&&p.t)||null;try{t=t||localStorage.getItem('jn.theme')||localStorage.getItem('jnnz-theme')}catch(e){}if(t!=='dark'&&t!=='light'){try{t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}}try{localStorage.setItem('jnnz-theme',t);localStorage.setItem('jn.theme',t)}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"查韵台 · 格律 · 荆南杞梓","url":"https://gelv.jingnan.net/tools/yun.html","description":"输入一个汉字，查《平水韵》韵部、声调、拼音、反切与同韵字，全部在浏览器本地完成。","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"荆南杞梓","url":"https://jingnan.net/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"荆南杞梓","item":"https://jingnan.net/"},{"@type":"ListItem","position":2,"name":"格律","item":"https://gelv.jingnan.net/"},{"@type":"ListItem","position":3,"name":"查韵台","item":"https://gelv.jingnan.net/tools/yun.html"}]}]}</script>
+<style id="tool-css">
+.tool-page{background:var(--paper);color:var(--ink)}
+.tool-wrap{max-width:920px;margin:0 auto;padding:104px 20px 64px}
+.tool-head{padding:8px 0 20px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.tool-kicker{font-size:12px;letter-spacing:.14em;color:var(--seal);font-weight:700;margin-bottom:8px}
+.tool-head h1{font-family:var(--font-display,Georgia,serif);font-size:clamp(28px,4.4vw,40px);font-weight:600;line-height:1.25;margin:0 0 10px}
+.tool-lead{font-size:14px;line-height:1.8;color:var(--ink2);margin:0}
+.tool-panel{background:var(--paper2);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.tool-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tool-bar input:not([type]),.tool-bar select{height:44px;padding:0 14px;border:1.5px solid var(--line2,var(--line));border-radius:12px;background:var(--paper);color:var(--ink);font-size:15px;font-family:inherit;min-width:0;flex:1 1 220px}
+.tool-bar select{flex:0 1 170px}
+.tool-bar textarea{width:100%;min-height:150px;padding:14px;border:1.5px solid var(--line2,var(--line));border-radius:12px;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.8;font-family:inherit;resize:vertical}
+.tool-bar input:focus-visible,.tool-bar select:focus-visible,.tool-bar textarea:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.tool-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--paper);font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;transition:opacity .15s ease}
+.tool-btn:hover,.tool-btn:focus-visible{opacity:.86}
+.tool-out{margin-top:20px;font-size:14px;line-height:1.8;color:var(--ink2)}
+.tool-out:empty{display:none}
+.tool-out h2,.tool-out h3{font-family:var(--font-display,Georgia,serif);color:var(--ink);font-weight:600;margin:16px 0 10px}
+.tool-out h2{font-size:20px}
+.tool-out h3{font-size:16px}
+.tool-out p{margin:0 0 8px}
+.tool-out a{color:var(--seal);text-decoration:underline;text-underline-offset:2px}
+.tool-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tool-chip{display:inline-flex;align-items:baseline;gap:6px;padding:7px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);text-decoration:none;font-size:14px;line-height:1.5;transition:border-color .15s ease,color .15s ease}
+a.tool-chip:hover,a.tool-chip:focus-visible{border-color:var(--seal);color:var(--seal)}
+.tool-chip small{color:var(--ink3);font-size:12px}
+.tool-meta{color:var(--ink3);font-size:13px}
+.pz-out{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pz-char{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:42px;padding:6px 0;border-bottom:1.5px solid var(--line2,var(--line));line-height:1.35}
+.pz-char b{font-size:18px;color:var(--ink)}
+.pz-char small{font-size:12px;color:var(--ink3)}
+.tool-note{font-size:12.5px;color:var(--ink3);line-height:1.8;margin:16px 0 0}
+.tool-note a{color:var(--ink2)}
+.tool-back{display:flex;flex-wrap:wrap;gap:10px;font-size:13.5px;margin:14px 0 0}
+.tool-back a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper2);color:var(--ink2);text-decoration:none}
+.tool-back a:hover,.tool-back a:focus-visible{border-color:var(--seal);color:var(--seal)}
+@media(max-width:640px){.tool-wrap{padding:88px 14px 48px}.tool-panel{padding:16px;border-radius:12px}.tool-head h1{font-size:26px}}
+@media print{.topbar,.footer,.skip-link,.tool-back,.tool-btn{display:none!important}.tool-wrap{padding:0;max-width:none}.tool-panel{border:0;padding:0}}
+</style>
+</head>
+<body class="tool-page">
+<a class="skip-link" href="#top">跳到主要内容</a>
+<div class="jn-page-bg" aria-hidden="true"></div>
+<div class="topbar"><a class="brand" href="../index.html"><span class="stamp">荆</span><span class="brand-name">格律</span></a><nav class="topnav"><a href="../index.html">首页</a><a href="../explore.html">探索地图</a><a href="../legal.html">免责声明</a></nav><div class="topact"><button class="iconbtn theme-btn" onclick="toggleTheme()" aria-label="切换明暗">☾</button></div></div>
+<main class="tool-wrap" id="top">
+<header class="tool-head">
+<div class="tool-kicker">TOOLS · 格律分站工具</div>
+<h1>查韵台</h1>
+<p class="tool-lead">输入一个汉字，查《平水韵》韵部、声调、拼音、反切与同韵字，全部在浏览器本地完成。</p>
+</header>
+<section class="tool-panel">
+<div class="tool-bar"><input id="ch" aria-label="输入一个汉字" placeholder="输入一个汉字，例如：东、月、花" onkeydown="if(event.key==='Enter')run()"><button class="tool-btn" type="button" onclick="run()">查韵</button></div><div id="out" class="tool-out" aria-live="polite"></div>
+</section>
+<p class="tool-note">全部在浏览器本地运行，不上传输入内容 · 工具结果仅供阅读学习参考 · <a href="../legal.html">免责声明</a></p>
+<p class="tool-back"><a href="../index.html">← 返回格律首页</a><a href="../explore.html">探索地图</a></p>
+</main>
+<footer class="footer"><div class="f-brand"><span class="seal">荆</span><span>荆南杞梓 · 中国古典文献二次整理语料库</span></div><div class="f-links"><a href="https://jingnan.net">主站</a><a href="../index.html">首页</a><a href="../explore.html">探索地图</a><a href="../legal.html">免责声明</a><a href="#top">回到顶部</a></div><div class="honest">数据来自开放来源 · 未逐字核对原典 · 欢迎勘误 · 仅使用必要偏好 Cookie（明暗/字号/行距/繁简/画境）</div></footer>
+<script defer src="../site-extra.js?v=56ab0dbc"></script>
+
+<script>function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+var D={chars:{},yun:{}};
+fetch('yun-data.json').then(function(r){return r.json()}).then(function(x){D=x||D});
+function run(){var c=document.getElementById('ch').value.trim().charAt(0);var out=document.getElementById('out');if(!c){out.innerHTML='';return}
+var o=(D.chars||{})[c];if(!o){out.innerHTML='<p>未收录「'+esc(c)+'」。</p>';return}
+var same=(D.yun[o.yun]||[]).slice(0,200);
+out.innerHTML='<h2>'+esc(c)+'</h2><p class="tool-meta">韵部：'+esc(o.yun)+' · 声调：'+esc(o.tone)+' · 拼音：'+esc(o.p)+'</p><p class="tool-meta">反切：'+esc(o.fan)+'</p>'+(o.url?'<p><a href="../'+esc(o.url)+'">查看该字条目 →</a></p>':'')+'<h3>同韵字（'+same.length+'）</h3><div class="tool-chips">'+same.map(function(x){var u=D.chars[x]&&D.chars[x].url;return u?'<a class="tool-chip" href="../'+esc(u)+'">'+esc(x)+'</a>':'<span class="tool-chip">'+esc(x)+'</span>'}).join('')+'</div>'}</script>
+</body>
+</html>
